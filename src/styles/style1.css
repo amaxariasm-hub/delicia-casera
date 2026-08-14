@@ -1,0 +1,281 @@
+/*=============================
+        CONFIGURACIÓN GENERAL
+=============================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:linear-gradient(
+        180deg,
+        #b71c1c 0%,
+        #991515 45%,
+        #750d0d 100%
+    );
+
+    min-height:100vh;
+    overflow-x:hidden;
+    position:relative;
+
+}
+
+/*=============================
+        FONDO
+=============================*/
+
+.background{
+
+    position:fixed;
+    inset:0;
+
+    z-index:-2;
+
+    background:
+    repeating-linear-gradient(
+
+        90deg,
+
+        transparent 0px,
+        transparent 45px,
+
+        rgba(255,248,239,.18) 46px,
+        rgba(255,248,239,.18) 48px
+
+    );
+
+    animation:fondo 8s linear infinite;
+
+}
+
+@keyframes fondo{
+
+    from{
+
+        background-position:0 0;
+
+    }
+
+    to{
+
+        background-position:0 140px;
+
+    }
+
+}
+
+
+/*=============================
+            LOGO
+=============================*/
+
+.logo h1{
+
+    color:#9b1b1b;
+
+    font-size:34px;
+
+    letter-spacing:1px;
+
+    font-weight:bold;
+
+}
+
+
+/*=============================
+      CONTENIDO PRINCIPAL
+=============================*/
+
+main{
+
+    width:90%;
+
+    max-width:1300px;
+
+    margin:70px auto;
+
+}
+
+/*=============================
+          TARJETAS
+=============================*/
+
+.contenedor-tarjetas{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:45px;
+
+    flex-wrap:wrap;
+
+}
+
+/*=============================
+          TARJETA
+=============================*/
+
+.card{
+
+    width:500px;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:.35s;
+
+    box-shadow:0 18px 30px rgba(0,0,0,.22);
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/*=============================
+     PARTE SUPERIOR TARJETA
+=============================*/
+
+.card-header{
+
+    background:#fff8ef;
+
+    color:#8f1010;
+
+    text-align:center;
+
+    padding:18px;
+
+}
+
+.card-header h2{
+
+    font-size:26px;
+
+}
+
+/*=============================
+      CUERPO TARJETA
+=============================*/
+
+.card-body{
+
+    background:#8b3a3a;
+
+    color:#fff8ef;
+
+    min-height:280px;
+
+    padding:30px;
+
+    line-height:1.8;
+
+    font-size:17px;
+
+}
+
+/*=============================
+      RECTÁNGULO INFERIOR
+=============================*/
+
+.informacion{
+
+    margin-top:70px;
+
+    background:#fff8ef;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    box-shadow:0 18px 30px rgba(0,0,0,.22);
+
+}
+
+.informacion h2{
+
+    color:#9b1b1b;
+
+    margin-bottom:20px;
+
+    font-size:30px;
+
+}
+
+.informacion p{
+
+    color:#444;
+
+    line-height:1.8;
+
+    font-size:17px;
+
+}
+
+/*=============================
+         RESPONSIVE
+=============================*/
+
+@media(max-width:1000px){
+
+    .navbar{
+
+        flex-direction:column;
+
+        height:auto;
+
+        padding:20px;
+
+        gap:20px;
+
+    }
+
+    .buscador{
+
+        width:100%;
+
+    }
+
+    .buscador input{
+
+        width:100%;
+
+    }
+
+    .card{
+
+        width:100%;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    .logo h1{
+
+        font-size:28px;
+
+        text-align:center;
+
+    }
+
+    .card-header h2{
+
+        font-size:22px;
+
+    }
+
+}

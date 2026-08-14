@@ -1,0 +1,635 @@
+/* ===========================
+   CONFIGURACIÓN GENERAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI", sans-serif;
+}
+
+
+body{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+        135deg,
+        #fff8ef,
+        #ffecec
+    );
+
+    overflow-x:hidden;
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+
+/* Marco exterior */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    inset:15px;
+
+    border:4px solid rgba(180,0,0,.15);
+
+    border-radius:25px;
+
+    pointer-events:none;
+
+    z-index:20;
+
+}
+
+
+/* ===========================
+   FONDO DE LÍNEAS ANIMADAS
+=========================== */
+
+
+.lineas-fondo{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:-1;
+
+}
+
+
+.lineas-fondo span{
+
+    position:absolute;
+
+    width:18px;
+
+    height:120%;
+
+    background:linear-gradient(
+        180deg,
+        transparent,
+        rgba(190,0,0,.18),
+        transparent
+    );
+
+    transform:rotate(35deg);
+
+    animation:moverLineas 8s linear infinite;
+
+}
+
+
+.lineas-fondo span:nth-child(1){
+
+    left:5%;
+
+    animation-delay:0s;
+
+}
+
+
+.lineas-fondo span:nth-child(2){
+
+    left:20%;
+
+    animation-delay:2s;
+
+}
+
+
+.lineas-fondo span:nth-child(3){
+
+    left:40%;
+
+    animation-delay:4s;
+
+}
+
+
+.lineas-fondo span:nth-child(4){
+
+    left:60%;
+
+    animation-delay:1s;
+
+}
+
+
+.lineas-fondo span:nth-child(5){
+
+    left:80%;
+
+    animation-delay:3s;
+
+}
+
+
+.lineas-fondo span:nth-child(6){
+
+    left:95%;
+
+    animation-delay:5s;
+
+}
+
+
+
+@keyframes moverLineas{
+
+    from{
+
+        top:-120%;
+
+    }
+
+    to{
+
+        top:120%;
+
+    }
+
+}
+
+
+
+/* ===========================
+   RECTÁNGULOS SUPERIORES
+=========================== */
+
+
+.decoracion-superior{
+
+    position:absolute;
+
+    top:45px;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:0 90px;
+
+}
+
+
+.barra{
+
+    height:18px;
+
+    width:230px;
+
+    border-radius:30px;
+
+
+    background:linear-gradient(
+        90deg,
+        #8f0000,
+        #df0000
+    );
+
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.15);
+
+}
+
+
+
+.centro{
+
+    width:300px;
+
+}
+
+
+
+
+/* ===========================
+   CONTENEDOR PRINCIPAL
+=========================== */
+
+
+.contenedor{
+
+    width:100%;
+
+    max-width:1100px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+
+
+/* ===========================
+   CABECERA
+=========================== */
+
+
+.cabecera{
+
+    text-align:center;
+
+    position:relative;
+
+    margin-top:80px;
+
+}
+
+
+
+.figura-roja{
+
+    position:absolute;
+
+    width:420px;
+
+    height:120px;
+
+    background:linear-gradient(
+        135deg,
+        rgba(190,0,0,.15),
+        rgba(255,0,0,.35)
+    );
+
+    border-radius:30px;
+
+    top:-20px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    z-index:-1;
+
+}
+
+
+
+.cabecera h1{
+
+    font-size:65px;
+
+    letter-spacing:5px;
+
+    color:#980000;
+
+    font-weight:800;
+
+}
+
+
+
+.linea-titulo{
+
+    width:180px;
+
+    height:6px;
+
+    margin:18px auto;
+
+    background:#b00000;
+
+    border-radius:20px;
+
+}
+
+
+
+.cabecera p{
+
+    color:#555;
+
+    font-size:18px;
+
+}
+
+
+
+/* ===========================
+   MENÚ
+=========================== */
+
+
+.menu{
+
+    margin-top:50px;
+
+    display:flex;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+
+
+.menu a{
+
+    text-decoration:none;
+
+    color:white;
+
+    background:#b00000;
+
+    padding:15px 35px;
+
+    border-radius:15px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+
+    box-shadow:
+
+    6px 6px 0 #870000;
+
+}
+
+
+
+.menu a:hover{
+
+
+    transform:translateY(-8px);
+
+
+    background:#d10000;
+
+
+    box-shadow:
+
+    10px 10px 0 #970000,
+
+    20px 20px 0 #7a0000;
+
+
+}
+
+
+
+/* ===========================
+   PANEL PRINCIPAL
+=========================== */
+
+
+.panel-itinerario{
+
+
+    margin-top:80px;
+
+
+    width:900px;
+
+
+    max-width:95%;
+
+
+    background:rgba(255,248,239,.95);
+
+
+    border-radius:25px;
+
+
+    padding:45px;
+
+
+    box-shadow:
+
+
+    0 20px 40px rgba(0,0,0,.18);
+
+
+
+}
+
+
+
+.panel-itinerario h2{
+
+
+    text-align:center;
+
+
+    color:#980000;
+
+
+    font-size:32px;
+
+
+}
+
+
+
+.separador{
+
+
+    width:150px;
+
+    height:5px;
+
+    background:#c00000;
+
+    border-radius:20px;
+
+    margin:20px auto;
+
+}
+
+
+
+
+.panel-itinerario p{
+
+
+    text-align:center;
+
+
+    color:#444;
+
+
+    font-size:17px;
+
+
+    line-height:1.8;
+
+
+}
+
+
+
+/* ===========================
+   TARJETAS INTERNAS
+=========================== */
+
+
+.tarjetas{
+
+
+    display:flex;
+
+    gap:25px;
+
+    justify-content:center;
+
+    margin-top:40px;
+
+}
+
+
+
+.tarjeta{
+
+
+    flex:1;
+
+
+    background:white;
+
+
+    border-radius:20px;
+
+
+    padding:25px;
+
+
+    text-align:center;
+
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.12);
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.tarjeta:hover{
+
+
+    transform:translateY(-10px);
+
+
+}
+
+
+
+.tarjeta h3{
+
+
+    color:#b00000;
+
+
+    margin-bottom:15px;
+
+
+}
+
+
+
+.tarjeta p{
+
+
+    font-size:15px;
+
+}
+
+
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+
+@media(max-width:900px){
+
+
+    body{
+
+        padding:20px;
+
+    }
+
+
+    .decoracion-superior{
+
+        display:none;
+
+    }
+
+
+
+    .cabecera h1{
+
+        font-size:42px;
+
+    }
+
+
+
+    .figura-roja{
+
+        width:280px;
+
+    }
+
+
+
+    .menu{
+
+        gap:15px;
+
+    }
+
+
+
+    .panel-itinerario{
+
+        padding:25px;
+
+    }
+
+
+
+    .tarjetas{
+
+        flex-direction:column;
+
+    }
+
+
+}

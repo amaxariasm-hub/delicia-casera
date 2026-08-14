@@ -1,0 +1,383 @@
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:#FFF8EE;
+    color:#333;
+    overflow-x:hidden;
+
+}
+
+/* ========================= */
+/* FONDO ANIMADO */
+/* ========================= */
+
+.background{
+
+    position:fixed;
+    inset:0;
+
+    z-index:-3;
+
+    background:
+    repeating-linear-gradient(
+
+        45deg,
+
+        transparent 0px,
+        transparent 42px,
+
+        rgba(180,0,0,.05) 43px,
+        rgba(180,0,0,.05) 46px
+
+    );
+
+    animation:fondo 12s linear infinite;
+
+}
+
+@keyframes fondo{
+
+    from{
+
+        background-position:0 0;
+
+    }
+
+    to{
+
+        background-position:250px 250px;
+
+    }
+
+}
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+.hero{
+
+    position:relative;
+
+    height:330px;
+
+    background:linear-gradient(
+
+        180deg,
+
+        #b40000,
+        #8f0000
+
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    overflow:hidden;
+
+}
+
+.onda{
+
+    position:absolute;
+
+    bottom:-1px;
+    left:0;
+
+    width:100%;
+    height:90px;
+
+    background:#FFF8EE;
+
+    border-radius:100% 100% 0 0;
+
+    transform:scaleX(1.4);
+
+}
+
+.hero-contenido{
+
+    position:relative;
+
+    z-index:2;
+
+    width:90%;
+    max-width:850px;
+
+    color:white;
+
+}
+
+.hero h1{
+
+    font-size:60px;
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    font-size:20px;
+
+    line-height:1.8;
+
+}
+
+/* ========================= */
+/* MAIN */
+/* ========================= */
+
+main{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:90px auto;
+
+}
+
+/* ========================= */
+/* FILAS */
+/* ========================= */
+
+.fila{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:70px;
+
+    margin-bottom:100px;
+
+}
+
+.inversa{
+
+    flex-direction:row-reverse;
+
+}
+
+/* ========================= */
+/* IMAGEN */
+/* ========================= */
+
+.imagen{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.imagen img{
+
+    width:100%;
+    max-width:420px;
+
+    border-radius:25px;
+
+    transition:.4s;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.18);
+
+}
+
+.imagen img:hover{
+
+    transform:scale(1.03);
+
+}
+
+/* ========================= */
+/* TEXTO */
+/* ========================= */
+
+.texto{
+
+    flex:1;
+
+    background:white;
+
+    padding:45px;
+
+    border-radius:25px;
+
+    border-left:8px solid #b40000;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+    transition:.35s;
+
+}
+
+.texto:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.texto h2{
+
+    color:#b40000;
+
+    font-size:34px;
+
+    margin-bottom:25px;
+
+}
+
+.texto p{
+
+    font-size:17px;
+
+    line-height:1.9;
+
+}
+
+/* ========================= */
+/* BOTÓN */
+/* ========================= */
+
+.seccion-boton{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:70px 0;
+
+}
+
+.boton{
+
+    text-decoration:none;
+
+    background:#b40000;
+
+    color:white;
+
+    padding:18px 45px;
+
+    border-radius:50px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    transition:.35s;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.25);
+
+}
+
+.boton:hover{
+
+    background:#8a0000;
+
+    transform:translateY(-6px);
+
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer{
+
+    width:100%;
+
+    height:140px;
+
+    overflow:hidden;
+
+}
+
+.onda-inferior{
+
+    width:100%;
+
+    height:140px;
+
+    background:linear-gradient(
+
+        180deg,
+
+        #b40000,
+        #8f0000
+
+    );
+
+    border-radius:100% 100% 0 0;
+
+    transform:scaleX(1.4);
+
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:900px){
+
+    .hero{
+
+        height:280px;
+
+    }
+
+    .hero h1{
+
+        font-size:42px;
+
+    }
+
+    .hero p{
+
+        font-size:16px;
+
+    }
+
+    .fila{
+
+        flex-direction:column;
+
+        gap:35px;
+
+    }
+
+    .inversa{
+
+        flex-direction:column;
+
+    }
+
+    .texto{
+
+        width:100%;
+
+    }
+
+}

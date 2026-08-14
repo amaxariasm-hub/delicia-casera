@@ -1,0 +1,453 @@
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+
+
+body{
+
+    min-height:100vh;
+
+    background:#fff8ef;
+
+    overflow-x:hidden;
+
+}
+
+
+
+/* Fondo con movimiento */
+
+.background{
+
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-2;
+
+
+    background:
+
+    repeating-linear-gradient(
+
+        90deg,
+
+        transparent 0px,
+
+        transparent 35px,
+
+        rgba(180,0,0,.13) 36px,
+
+        rgba(180,0,0,.13) 40px
+
+    );
+
+
+    animation:fondo 8s linear infinite;
+
+
+}
+
+
+
+@keyframes fondo{
+
+
+    from{
+
+        background-position:0;
+
+    }
+
+
+    to{
+
+        background-position:120px;
+
+    }
+
+
+}
+
+
+
+
+
+/* Lineas decorativas */
+
+
+.lineas{
+
+
+    width:100%;
+
+    height:60px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:end;
+
+    gap:15px;
+
+}
+
+
+
+.lineas span{
+
+
+    width:15px;
+
+    height:35px;
+
+    background:#b40000;
+
+    border-radius:10px 10px 0 0;
+
+
+    animation:subir 2s infinite alternate;
+
+
+}
+
+
+
+
+.lineas span:nth-child(2){
+
+    height:50px;
+
+    animation-delay:.2s;
+
+}
+
+
+
+.lineas span:nth-child(3){
+
+    height:25px;
+
+    animation-delay:.4s;
+
+}
+
+
+
+.lineas span:nth-child(4){
+
+    height:45px;
+
+    animation-delay:.6s;
+
+}
+
+
+
+.lineas span:nth-child(5){
+
+    height:30px;
+
+    animation-delay:.8s;
+
+}
+
+
+
+
+@keyframes subir{
+
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+
+    to{
+
+        transform:translateY(-10px);
+
+    }
+
+
+}
+
+
+
+
+
+/* Contenido */
+
+
+main{
+
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:80px auto;
+
+
+}
+
+
+
+h1{
+
+
+    text-align:center;
+
+    color:#b40000;
+
+    font-size:50px;
+
+    margin-bottom:60px;
+
+
+}
+
+
+
+
+.contacto{
+
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:50px;
+
+    flex-wrap:wrap;
+
+
+}
+
+
+
+
+.tarjeta,
+.formulario{
+
+
+    width:450px;
+
+    min-height:350px;
+
+
+    background:#b40000;
+
+
+    color:white;
+
+
+    border-radius:25px;
+
+
+    padding:40px;
+
+
+    box-shadow:
+
+    0 15px 35px rgba(0,0,0,.25);
+
+
+}
+
+
+
+
+h2{
+
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+p{
+
+    line-height:1.8;
+
+}
+
+
+
+
+.datos{
+
+    margin-top:30px;
+
+}
+
+
+
+
+
+input,
+textarea{
+
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:18px;
+
+
+    border:none;
+
+    border-radius:15px;
+
+
+}
+
+
+
+
+textarea{
+
+
+    height:100px;
+
+    resize:none;
+
+
+}
+
+
+
+
+button{
+
+
+    width:100%;
+
+    padding:15px;
+
+
+    border:none;
+
+
+    border-radius:30px;
+
+
+    background:white;
+
+
+    color:#b40000;
+
+
+    font-weight:bold;
+
+
+    cursor:pointer;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+button:hover{
+
+
+    transform:translateY(-5px);
+
+}
+
+
+
+
+
+/* Botón itinerario */
+
+
+.menu-inferior{
+
+
+    display:flex;
+
+    justify-content:center;
+
+    margin:40px;
+
+
+}
+
+
+
+.menu-inferior a{
+
+
+    text-decoration:none;
+
+
+    color:white;
+
+
+    background:#b00000;
+
+
+    padding:15px 40px;
+
+
+    border-radius:40px;
+
+
+    font-weight:bold;
+
+
+    box-shadow:0 10px 20px rgba(0,0,0,.25);
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.menu-inferior a:hover{
+
+
+    transform:translateY(-5px);
+
+
+    background:#870000;
+
+
+}
+
+
+
+
+
+@media(max-width:900px){
+
+
+    .tarjeta,
+    .formulario{
+
+        width:100%;
+
+    }
+
+
+}
